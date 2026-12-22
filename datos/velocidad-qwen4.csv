@@ -1,0 +1,8 @@
+fecha,configuracion,prosa_tok_s,codigo_tok_s,usuarios4_tok_s,usuarios8_tok_s,largo_tok_s,largo_inicio_s,clave_encontrada,aciertos_de_20,textos_con_cjk_de_12
+2026-12-22,mtp0,33,33,117,182,33,14.3,si,20,2
+2026-12-22,mtp2,44,58,132,203,54,14.8,si,20,1
+2026-12-22,mtp3,39,61,114,182,48,14.8,si,20,2
+2026-12-22,mtp4,36,62,106,169,51,14.9,si,20,0
+2026-12-22,mtp2plus,78,94,175,236,85,11.3,si,20,1
+2026-12-22,dflash3,86,131,188,268,140,12.8,no,20,0
+2026-12-22,dflash7,65,132,154,224,84,12.0,si,20,1
