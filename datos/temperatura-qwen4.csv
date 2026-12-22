@@ -1,0 +1,6 @@
+fecha,modelo,temperatura,razonando,textos,errores_marcados,textos_limpios
+2026-12-22,Qwen4-35B-A3B-NVFP4,1.0,no,16,36,3
+2026-12-22,Qwen4-35B-A3B-NVFP4,0.6,no,16,22,6
+2026-12-22,Qwen4-35B-A3B-NVFP4,0.3,no,16,15,6
+2026-12-22,Qwen4-35B-A3B-NVFP4,1.0,si,16,37,2
+2026-12-22,Qwen4-35B-A3B-NVFP4,0.6,si,16,51,2

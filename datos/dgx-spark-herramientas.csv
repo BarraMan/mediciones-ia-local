@@ -1,0 +1,11 @@
+fecha,modelo,configuracion,razonando,version_banco,correctas,total,llamadas_como_texto,compuerta
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0 MTP=3,si,v2.1,238,240,0,pasa
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0 MTP=3,si,v2.2,240,240,0,pasa
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0 MTP=3,no,v2.1,225,240,0,no
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0 MTP=3,si,v2.1,216,240,9,no
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0 MTP=3,no,v2.1,225,240,0,no
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0 MTP=3,no,v2.2,239,240,0,pasa
+2026-11-17,Qwen3.6-35B-A3B,vLLM v0.33.0 MTP=3 + guarda,si,v2.2,235,240,0,no
+2026-12-22,Qwen4-35B-A3B,MTP=3,,v2.2,237,240,0,pasa
+2026-12-22,Qwen4-35B-A3B,MTP=2,,v2.2,236,240,1,no
+2026-12-22,Qwen4-35B-A3B,MTP=2 optimizado,,v2.2,235,240,0,pasa

@@ -1,0 +1,19 @@
+fecha,motor,equipo,caracteres,audio_s,computo_s,rtf,valido,grafica,etiqueta,nota
+2026-10-20,Chatterbox,DGX Spark,57,3.480,2.131,0.612,si,no,,
+2026-10-20,Chatterbox,DGX Spark,57,4.120,2.229,0.541,si,no,,
+2026-10-20,Chatterbox,DGX Spark,57,3.720,1.995,0.536,si,no,,
+2026-10-20,Chatterbox,DGX Spark,57,3.960,2.103,0.531,si,no,,
+2026-10-20,Chatterbox,DGX Spark,64,4.720,2.463,0.522,si,si,Chatterbox · 64 caracteres,
+2026-10-20,Chatterbox,DGX Spark,64,4.280,2.235,0.522,si,no,,
+2026-10,Chatterbox,DGX Spark,13,1.080,2.007,1.859,si,no,,frase muy corta
+2026-11-08,Chatterbox,DGX Spark,508,28.120,29.381,1.045,si,si,Chatterbox · 508 caracteres sin dividir,sin dividir el texto
+2026-11-08,Chatterbox,DGX Spark,1528,99.580,53.056,0.533,si,si,Chatterbox · 1528 caracteres en 7 partes,
+2026-11-08,Chatterbox,DGX Spark,508,33.820,18.377,0.543,si,si,Chatterbox · 508 caracteres en 3 partes,otro nodo igual
+2026-11-08,Chatterbox,DGX Spark,508,35.300,20.057,0.568,si,no,,
+2026-11-08,Chatterbox,DGX Spark,1496,95.820,66.515,0.694,si,no,,uso real
+2026-11-08,Chatterbox,DGX Spark,352,23.330,15.103,0.647,si,no,,uso real
+2026-11-08,Qwen3-TTS 1.7B,DGX Spark,1876,116.3,53.6,0.461,si,no,,2 bloques largos
+2026-11-08,Qwen3-TTS 1.7B,DGX Spark,1876,171.5,32.1,0.187,no,no,,error al dividir: un bloque por verso y 28 reintentos
+2026-11-08,Qwen3-TTS 1.7B,DGX Spark,1876,135.4,14.7,0.109,si,si,Qwen3-TTS · 1876 caracteres sin control de tono,18 bloques; 8 en paralelo; 0 reintentos
+2026-11-08,Qwen3-TTS 1.7B,DGX Spark,1876,127.3,33.4,0.262,si,si,Qwen3-TTS · 1876 caracteres con control de tono,18 bloques; 6 reintentos
+2026-07-09,Piper es_MX-claude-high,Jetson Orin Nano 8 GB,31,1.904,0.220,0.115,si,si,Piper en Jetson Orin Nano · 31 caracteres,

@@ -1,0 +1,36 @@
+fecha,modelo,motor,razonando,metodo,prueba,entrada_tokens,usuarios,tok_s,valido,nota
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,generacion,512,1,13.9,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,generacion,8000,1,14.4,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,generacion,32000,1,13.6,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,concurrencia,,2,28.9,no,prefijo compartido entre usuarios
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,concurrencia,,4,50.9,no,prefijo compartido entre usuarios
+2026-11-06,Qwen3.8-27B,vLLM v0.27.1,si,banco v1,concurrencia,,6,73.8,no,prefijo compartido entre usuarios
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,generacion,512,1,14.9,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,generacion,8000,1,14.7,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,generacion,32000,1,14.0,si,
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,concurrencia,,2,37.0,no,prefijo compartido entre usuarios
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,concurrencia,,4,57.0,no,prefijo compartido entre usuarios
+2026-11-06,Qwen3.8-27B,vLLM v0.33.0,si,banco v1,concurrencia,,6,80.7,no,prefijo compartido entre usuarios
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,generacion,512,1,15.3,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,generacion,8000,1,13.7,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,generacion,32000,1,13.7,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,concurrencia,,1,14.7,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,concurrencia,,2,29.5,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,concurrencia,,4,56.0,si,
+2026-11-07,Qwen3.8-27B,vLLM v0.33.0,si,banco v2.1,concurrencia,,6,71.1,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 1,generacion,512,1,92.6,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 1,generacion,8000,1,94.7,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 1,generacion,32000,1,96.5,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 2,generacion,512,1,97.2,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 2,generacion,8000,1,92.8,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,si,banco v1 corrida 2,generacion,32000,1,91.0,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,no,banco v1 corrida 2,generacion,512,1,85.5,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,no,banco v1 corrida 2,generacion,8000,1,83.3,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.27.1,no,banco v1 corrida 2,generacion,32000,1,82.2,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,generacion,512,1,103.4,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,generacion,8000,1,99.7,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,generacion,32000,1,96.8,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,concurrencia,,1,103.5,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,concurrencia,,2,162.3,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,concurrencia,,4,257.5,si,
+2026-11-07,Qwen3.6-35B-A3B,vLLM v0.33.0,si,banco v2.1,concurrencia,,6,303.2,si,

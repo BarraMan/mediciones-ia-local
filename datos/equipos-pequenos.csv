@@ -1,0 +1,14 @@
+fecha,equipo,modelo,cuant,contexto,prueba,lectura_tok_s,generacion_tok_s,salida_tokens,grafica,nota
+2026-07-03,Jetson AGX Xavier 32 GB,Gemma 4 12B,UD-Q6_K_XL,4096-8192,8 turnos cortos,34.3-100.6,6.3-6.6,,no,modo MAXN
+2026-07-03,Jetson AGX Xavier 32 GB,Gemma 4 12B,UD-Q6_K_XL,,respuesta larga,56.9,6.44,1174,si,
+2026-07,Jetson AGX Xavier 32 GB,Gemma 4 12B,UD-Q6_K_XL,,documento de 7920 tokens,,6.08,7920,no,21 min 42 s
+2026-07,Jetson Orin Nano 8 GB,Gemma 4 E4B QAT,UD-Q4_K_XL,4096,consola,125.6-138.4,12.9-13.4,,no,
+2026-07,Jetson Orin Nano 8 GB,Gemma 4 E4B QAT,UD-Q4_K_XL,,respuesta larga,119.7,12.55,1451,si,
+2026-07-17,Jetson Orin Nano 8 GB,Gemma 4 E4B QAT,UD-Q4_K_XL,,leer un ticket en foto,152.1,12.78,971,no,77.8 s en total
+2026-07-11,Tableta Red Magic Astra,Gemma 4 26B-A4B,Q4_K_M,,conversacion,29.5,6.48,265,si,bajo de 7.55 a 6.48; despues una pausa de 117 s por falta de memoria
+2026-09,VPS 4 vCPU Xeon E312xx,Gemma 4 E2B,Q8_0,4096,respuesta larga,,3.66,976,si,bajo de 4.73 (token 291) a 3.66
+2026-09,VPS 4 vCPU Xeon E312xx,Gemma 4 E2B,Q4_K_M,4096,4 hilos,16.3,3.37,249,si,
+2026-09,VPS 4 vCPU Xeon E312xx,Llama 3.2 1B,Q4_K_M,,4 hilos,34.0,4.95,371,si,
+2026-09,VPS 4 vCPU Xeon E312xx,Qwen2.5 1.5B,Q4_K_M,4096,4 hilos,25.9,4.90,243,si,
+2026-09,VPS 4 vCPU Xeon E312xx,Qwen2.5 1.5B,Q4_K_M,4096,3 hilos,18.9,3.17,140,no,
+2026-09,VPS 4 vCPU Xeon E312xx,Qwen2.5 1.5B,Q4_K_M,4096,4 hilos y prompt de 2100,22.1,3.56,101,no,

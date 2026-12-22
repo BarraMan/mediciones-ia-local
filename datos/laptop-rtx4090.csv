@@ -1,0 +1,17 @@
+fecha,motor,prueba,cache_expertos_mib,contexto,prompt_tokens,salida_tokens,lectura_tok_s,generacion_tok_s,vram_mib,nota
+2026-12-19,llama.cpp,una generacion,0,65536,33,400,,27.3,5590,
+2026-12-19,llama.cpp,una generacion,0,262144,33,400,,27.7,9018,
+2026-12-19,llama.cpp,una generacion,4096,262144,46,1500,,41.7,13188,
+2026-12-19,llama.cpp,una generacion,5120,262144,33,1500,,48.2,14234,pico de VRAM
+2026-12-19,llama.cpp,una generacion,5120,262144,4,1500,,49.7,14596,servidor con dos lugares
+2026-12-19,llama.cpp,prompt largo en frio,4096,262144,43908,67,546.9,36.4,13204,
+2026-12-19,llama.cpp,prompt largo en frio,5120,262144,43921,81,559.2,43.5,14234,
+2026-12-19,llama.cpp,dos generaciones: peticion A,5120,262144,46,1500,,27.6,,
+2026-12-19,llama.cpp,dos generaciones: peticion B,5120,262144,4,1500,,27.9,,
+2026-12-19,llama.cpp,generacion mientras otro lee en frio,5120,262144,46,1500,,12.1,,
+2026-12-19,Strata,una generacion,,262144,46,1500,,115.9,14706,VRAM en reposo
+2026-12-19,Strata,una generacion,,262144,4,1500,,116.7,,
+2026-12-19,Strata,una generacion,,262144,4,1500,,152.1,,
+2026-12-19,Strata,prompt largo en frio,,262144,43921,70,3933.2,139.5,,
+2026-12-19,Strata,dos generaciones,,262144,4,3000,,153.8,,total de ambas; calculado con 19.5 s de reloj
+2026-12-20,Strata,uso real con un agente,,262144,,3844,,154.3,,
