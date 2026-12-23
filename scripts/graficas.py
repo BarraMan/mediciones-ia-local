@@ -73,3 +73,16 @@ b = ax.barh([f["etiqueta"] for f in d], [float(f["rtf"]) for f in d], color=[GR 
 ax.bar_label(b, fmt="%.2f", padding=4); ax.axvline(1, color=NA, ls="--", lw=1.2); ax.text(1.015, 5.6, "tiempo real", color=NA, fontsize=10)
 ax.set(xlim=(0, 1.25), xlabel="Segundos de cómputo por segundo de audio (menos es mejor)", title="Voz local"); ax.tick_params(axis="y", labelsize=10)
 guardar(fig, "voz.png")
+
+# 6. Qwen3.8-27B: checkpoint y decodificación especulativa
+d = [f for f in filas("qwen3.8-especulativa.csv") if f["valido"] == "si" and f["controlador"] == "580.196.07" and f["usuarios"] == "1"]
+pr = [("corto", "Prosa\ncorta"), ("espanol", "Español"), ("codigo", "Código"), ("razonamiento", "Razonamiento"), ("largo60k", "Resumen\n60k"), ("agente60k", "Agente\n60k")]
+et = [("Inferact", "MTP=3", GR), ("NVIDIA", "MTP=3", AZ), ("NVIDIA", "DFlash2, 7 tokens", VE)]
+fig, ax = plt.subplots(figsize=(10.5, 5.2))
+for i, (ck, es, col) in enumerate(et):
+    y = [next(float(f["tok_s_peticion"]) for f in d if (f["checkpoint"], f["especulativa"], f["prueba"]) == (ck, es, p)) for p, _ in pr]
+    b = ax.bar([k + (i - 1) * .27 for k in range(len(pr))], y, width=.25, color=col, label=f"{ck}, {es}")
+    ax.bar_label(b, fmt="%.1f", padding=2, fontsize=10)
+ax.set_xticks(range(len(pr)), [n for _, n in pr]); ax.set(ylim=(0, 62), ylabel="Tokens por segundo, una petición",
+       title="Qwen3.8-27B NVFP4 en un DGX Spark: checkpoint y decodificación especulativa\nvLLM v0.35.0 · 2026-12-23")
+ax.legend(frameon=False, loc="upper left"); guardar(fig, "qwen3.8-especulativa.png")

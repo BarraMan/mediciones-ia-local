@@ -2,6 +2,8 @@
 
 **Resultado:** con una petición, Qwen3.6-35B-A3B genera unos 100 tok/s y Qwen3.8-27B unos 15. Con seis, el total sube a 303 y 71.
 
+**Actualización del 2026-12-23:** con el checkpoint de NVIDIA y DFlash2, Qwen3.8-27B llegó a 46.9 tok/s en razonamiento. Es otro banco, así que no se compara directamente con estas tablas: [resultados](../resultados/2026-12-23-qwen3.8-nvfp4-dflash2.md).
+
 Equipo: un NVIDIA GB10 (DGX Spark, 128 GB) por modelo. Pesos NVFP4, KV en fp8 y MTP=3, salvo donde se indica.
 
 ![Velocidad total según la carga](../graficas/dgx-spark-concurrencia.png)
