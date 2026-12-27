@@ -1,0 +1,2 @@
+model,razonamiento,codigo,instrucciones,extraccion,tools,contexto,ttft,tps,conc_tps,errors,razonamiento_lat,codigo_lat,instrucciones_lat,extraccion_lat,tools_lat,contexto_lat,razonamiento_tok,codigo_tok,instrucciones_tok,extraccion_tok,tools_tok,contexto_tok
+loyal-6gb,95.83,58.33,100.0,83.33,100.0,100.0,2.05,22.6,43.7,0,10.43,20.8,8.34,6.94,5.03,94.78,215.0,458.0,141.5,126.0,87.0,114

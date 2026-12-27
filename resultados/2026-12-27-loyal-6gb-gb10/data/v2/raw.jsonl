@@ -1,0 +1,72 @@
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r01", "ok": true, "latency": 7.07, "completion_tokens": 149, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r02", "ok": true, "latency": 20.36, "completion_tokens": 457, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r03", "ok": true, "latency": 16.89, "completion_tokens": 378, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r04", "ok": true, "latency": 7.76, "completion_tokens": 153, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r05", "ok": true, "latency": 14.02, "completion_tokens": 286, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r06", "ok": true, "latency": 11.56, "completion_tokens": 180, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r07", "ok": false, "latency": 12.4, "completion_tokens": 249, "finish": "stop", "error": null, "output": "Cada máquina hace 1 pieza en 5 minutos. Con 100 máquinas, cada minuto producen 100 piezas, así que hacen 100 piezas en 1 minuto.\n\nRESPUESTA: 1 minuto"}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r08", "ok": true, "latency": 5.46, "completion_tokens": 92, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r09", "ok": false, "latency": 11.78, "completion_tokens": 229, "finish": "stop", "error": null, "output": "RESPUESTA: 12614"}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r10", "ok": true, "latency": 7.11, "completion_tokens": 118, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r11", "ok": true, "latency": 16.19, "completion_tokens": 340, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r12", "ok": true, "latency": 11.47, "completion_tokens": 224, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c01", "ok": true, "latency": 9.46, "completion_tokens": 176, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c02", "ok": true, "latency": 15.96, "completion_tokens": 326, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c03", "ok": true, "latency": 12.05, "completion_tokens": 214, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c04", "ok": true, "latency": 17.81, "completion_tokens": 358, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c05", "ok": false, "latency": 229.94, "completion_tokens": 5159, "finish": "stop", "error": null, "output": "```python\ndef es_palindromo(s: str) -> bool:\n    acentos = {\n        'ã': 'a', 'ą': 'a', 'ä': 'a', 'à': 'a', 'å': 'a',\n        'é': 'e', 'ë': 'e', 'ê': 'e',\n        'í': 'i', 'î': 'i', 'ï': 'i',\n        'ñ': 'n',\n        'ó': 'o', 'ô': 'o', 'õ': 'o',\n        'ú': 'u', 'ü': 'u',\n        'ý': 'y',\n   "}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c06", "ok": false, "latency": 56.81, "completion_tokens": 1267, "finish": "stop", "error": null, "output": "```python\ndef digito_luhn_valido(num: str) -> bool:\n    digits = ''.join(c for c in num if c.isdigit())\n    if not digits.isdigit() or not (12 <= len(digits) <= 16):\n        return False\n\n    total = 0\n    for i, digit in enumerate(digits[-1::-1], 1):\n        total += int(digit) * 2 if i % 2 else in"}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i01", "ok": true, "latency": 7.63, "completion_tokens": 132, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i02", "ok": true, "latency": 10.51, "completion_tokens": 193, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i03", "ok": true, "latency": 9.73, "completion_tokens": 171, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i04", "ok": true, "latency": 6.35, "completion_tokens": 117, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i05", "ok": true, "latency": 3.04, "completion_tokens": 51, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i06", "ok": true, "latency": 22.21, "completion_tokens": 458, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e01", "ok": true, "latency": 10.25, "completion_tokens": 162, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e02", "ok": false, "latency": 7.96, "completion_tokens": 132, "finish": "stop", "error": null, "output": "[\"Monterrey\", \"Mérida\", \"Guadalara\"]"}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e03", "ok": true, "latency": 4.67, "completion_tokens": 56, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t01", "ok": true, "latency": 5.0, "completion_tokens": 55, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t02", "ok": true, "latency": 10.73, "completion_tokens": 219, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t03", "ok": true, "latency": 4.41, "completion_tokens": 87, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t04", "ok": true, "latency": 1.38, "completion_tokens": 16, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t05", "ok": true, "latency": 8.42, "completion_tokens": 178, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t06", "ok": true, "latency": 3.35, "completion_tokens": 60, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t07", "ok": true, "latency": 3.75, "completion_tokens": 68, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r01", "ok": true, "latency": 7.81, "completion_tokens": 149, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r02", "ok": true, "latency": 21.18, "completion_tokens": 460, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r03", "ok": true, "latency": 14.12, "completion_tokens": 282, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r04", "ok": true, "latency": 16.95, "completion_tokens": 312, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r05", "ok": true, "latency": 12.98, "completion_tokens": 276, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r06", "ok": true, "latency": 11.61, "completion_tokens": 220, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r07", "ok": true, "latency": 21.75, "completion_tokens": 463, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r08", "ok": true, "latency": 10.4, "completion_tokens": 188, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r09", "ok": false, "latency": 13.04, "completion_tokens": 262, "finish": "stop", "error": null, "output": "A = 10000 × (1 + 0.08)^3 = 10000 × 1.26144 = 12614.4 ≈ 12614\n\nRESPUESTA: 12614"}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r10", "ok": true, "latency": 6.06, "completion_tokens": 95, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r11", "ok": true, "latency": 15.56, "completion_tokens": 318, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "razonamiento", "task": "r12", "ok": true, "latency": 6.18, "completion_tokens": 91, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c01", "ok": false, "latency": 11.58, "completion_tokens": 190, "finish": "stop", "error": null, "output": "```python\ndef rle(s: str) -> str:\n    if not s:\n        return \"\"\n    result = []\n    count = 1\n    for i in range(1, len(s)):\n        if s[i] != s[i - 1]:\n            result.append(str(count) + s[i - 1])\n            count = 1\n        else:\n            count += 1\n    result.append(str(count) + s[-1]"}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c02", "ok": true, "latency": 11.77, "completion_tokens": 227, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c03", "ok": true, "latency": 18.8, "completion_tokens": 380, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c04", "ok": false, "latency": 13.78, "completion_tokens": 265, "finish": "stop", "error": null, "output": "```python\ndef top_k(palabras: list[str], k: int) -> list[str]:\n    if k <= 0:\n        return []\n\n    frecuencias = {}\n    for palabra in palabras:\n        frecuencias[palabra] = frecuencias.get(palabra, 0) + 1\n\n    ordenadas = sorted(frecuencias.items(), key=lambda item: (-item[1], item[0]))\n    ret"}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c05", "ok": false, "latency": 68.3, "completion_tokens": 1514, "finish": "stop", "error": null, "output": "```python\nimport re\nimport unicod\n\ndef es_palindromo(s: str) -> bool:\n    s = unicod.normalize(\"NFD\", s.lower())\n    s = re.sub(r\"[^\\w]\", \"\")\n    return s == s[::-1]\n```"}
+{"model": "loyal-6gb", "cat": "codigo", "task": "c06", "ok": false, "latency": 65.0, "completion_tokens": 1449, "finish": "stop", "error": null, "output": "```python\ndef digito_luhn_valido(num: str) -> bool:\n    digits = [c for c in num if c != ' ']\n    if not digits or len(digits) < 2:\n        return False\n\n    if any(c not in \"0123456789\" for c in digits):\n        return False\n\n    total = 0\n    for i, c in enumerate(digits, 1):\n        if i % 2 == 0"}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i01", "ok": true, "latency": 7.74, "completion_tokens": 126, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i02", "ok": true, "latency": 7.2, "completion_tokens": 112, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i03", "ok": true, "latency": 7.89, "completion_tokens": 151, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i04", "ok": true, "latency": 6.22, "completion_tokens": 108, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i05", "ok": true, "latency": 4.27, "completion_tokens": 54, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "instrucciones", "task": "i06", "ok": true, "latency": 100.69, "completion_tokens": 2261, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e01", "ok": true, "latency": 11.06, "completion_tokens": 177, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e02", "ok": true, "latency": 8.58, "completion_tokens": 131, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "extraccion", "task": "e03", "ok": true, "latency": 4.22, "completion_tokens": 56, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t01", "ok": true, "latency": 5.01, "completion_tokens": 56, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t02", "ok": true, "latency": 12.23, "completion_tokens": 253, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t03", "ok": true, "latency": 4.78, "completion_tokens": 96, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t04", "ok": true, "latency": 1.9, "completion_tokens": 28, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t05", "ok": true, "latency": 9.12, "completion_tokens": 194, "finish": "tool_calls", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t06", "ok": true, "latency": 2.84, "completion_tokens": 49, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "tools", "task": "t07", "ok": true, "latency": 8.6, "completion_tokens": 180, "finish": "stop", "error": null}
+{"model": "loyal-6gb", "cat": "contexto", "task": "ctx8k", "ok": true, "latency": 29.57, "completion_tokens": 131, "finish": "stop", "error": null, "prompt_tokens": 11291}
+{"model": "loyal-6gb", "cat": "contexto", "task": "ctx32k", "ok": true, "latency": 96.68, "completion_tokens": 148, "finish": "stop", "error": null, "prompt_tokens": 44866}
+{"model": "loyal-6gb", "cat": "contexto", "task": "ctx100k", "ok": true, "latency": 368.31, "completion_tokens": 136, "finish": "stop", "error": null, "prompt_tokens": 140123}
+{"model": "loyal-6gb", "cat": "speed", "task": "speed", "ok": true, "ttft": 0.505, "tps": 22.6, "conc_tps": 42.4, "conc": 4, "error": null}

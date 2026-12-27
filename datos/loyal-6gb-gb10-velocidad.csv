@@ -1,0 +1,7 @@
+fecha,modelo,motor,razonando,metodo,prueba,entrada_tokens,usuarios,tok_s,valido,nota
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,llama-bench,lectura de prompt,512,1,491.97,si,±10.18
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,llama-bench,generacion,512,1,20.23,si,±0.39
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,bateria v1,generacion,,1,22.6,si,
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,bateria v1,concurrencia,,4,43.7,si,
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,bateria v2,generacion,,1,22.6,si,
+2026-12-27,Loyal 6GB (27B ternario TQ1_0),llama.cpp 1f1e6cb26 + parche TQ1_0,si,bateria v2,concurrencia,,4,42.4,si,
