@@ -4,6 +4,8 @@
 
 Equipo: un NVIDIA GB10 (DGX Spark, 128 GB unificados, ~273 GB/s), pesos 100 % en GPU. El motor es llama.cpp `1f1e6cb26` con el parche oficial que añade el kernel CUDA de TQ1_0; sin ese parche la cuantización no se decodifica. Servidor con `-ngl 99`, contexto de 196608, flash attention activado y modo de razonamiento activado, que es el valor por defecto del modelo y que la compilación no permite apagar.
 
+![DGX Spark: Loyal 6GB frente a Qwen3.8 y Qwen3.6](../graficas/dgx-spark-velocidad-comparada.png)
+
 ## Calidad (batería v1 y v2, dos repeticiones por tarea)
 
 | Categoría | v1 (68 tareas) | v2 (72 tareas) |

@@ -5,6 +5,7 @@ Resultados de modelos y equipos que probamos nosotros: DGX Spark, una laptop con
 *Our own local-AI benchmarks: LLM speed, tool calling, Spanish quality and voice on DGX Spark (GB10), RTX 4090 laptop, Jetson and CPU-only hosts. Reports are in Spanish; data files are plain CSV.*
 
 ![DGX Spark: velocidad total según la carga](graficas/dgx-spark-concurrencia.png)
+![DGX Spark: Loyal 6GB frente a Qwen3.8 y Qwen3.6](graficas/dgx-spark-velocidad-comparada.png)
 
 ## Tableros
 
@@ -13,7 +14,7 @@ Resultados de modelos y equipos que probamos nosotros: DGX Spark, una laptop con
 | [DGX Spark: velocidad](tableros/dgx-spark-velocidad.md) | Qwen3.6-35B-A3B: 103 tok/s con una petición y 303 con seis. Qwen3.8-27B: 15 y 71 |
 | [Qwen3.8-27B: checkpoint de NVIDIA y DFlash2](resultados/2026-12-23-qwen3.8-nvfp4-dflash2.md) | Razonamiento: de 20.4 a 46.9 tok/s con una petición. Código: de 22.3 a 50.0 |
 | [DGX Spark: calidad y herramientas](tableros/dgx-spark-calidad.md) | Qwen3.8-27B acertó 240 de 240 llamadas a herramientas |
-| [Loyal 6GB en DGX Spark](tableros/loyal-6gb-gb10.md) | 27B ternario en 5.73 GiB: 22.6 tok/s con una petición; 100 % en herramientas, instrucciones y contexto largo |
+| [Loyal 6GB en DGX Spark](tableros/loyal-6gb-gb10.md) | 27B ternario en 5.73 GiB: 22.6 tok/s con una petición; 100 % en herramientas, instrucciones y contexto largo · [gráf](graficas/dgx-spark-velocidad-comparada.png) |
 | [Español](tableros/espanol.md) | Textos limpios de 48: Qwen3.6, 37; Qwen4, 9 |
 | [Laptop RTX 4090](tableros/laptop-rtx4090.md) | Qwen4-35B-A3B con 262K en 16 GB: 116 tok/s con Strata, 48 con llama.cpp |
 | [Jetson, tableta y VPS](tableros/equipos-pequenos.md) | Orin Nano de 8 GB: 12.6 tok/s con Gemma 4 E4B |
